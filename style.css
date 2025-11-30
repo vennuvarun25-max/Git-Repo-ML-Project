@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 40px 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    color: #300eef;
+    font-weight: 400;
+    
+    /* FULL SCREEN BACKGROUND IMAGE */
+    background: url('faang-companies.png') no-repeat center center/cover;
+}
+
+/* GLASS CARD */
+.card {
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.265);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(4px);
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    border-left: 1px solid rgba(246, 236, 236, 0.4);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.089);
+    margin:25px;
+}
+
+h1 {
+    text-align: center;
+    color: #7a0af1;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 15px;
+    margin-top: 12px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.15);
+    color: black;
+}
+
+input:focus {
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+
+    background: linear-gradient(90deg,#43ef68,#7bdf08);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+    font-size: 17px;
+    font-weight: bold;
+    color: black;
+}
+
+.reset {
+    background: #ee0202 !important;
+    color: white;
+}
+
+.result {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.progress {
+    width: 100%;
+    height: 22px;
+    background: rgba(0,0,0,0.4);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00ffcc, #00ffaa);
+    transition: width 1s ease;
+}
+
+#percent {
+    font-size: 30px;
+    margin-top: 12px;
+    color: #00ffaa;
+}
+#msg{
+    color: #00ffaa;
+}
